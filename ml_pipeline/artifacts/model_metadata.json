@@ -1,0 +1,27 @@
+{
+  "backbone": "mobilenet_v3_small",
+  "class_names": [
+    "Grade_A",
+    "Grade_B",
+    "Grade_C",
+    "Reject"
+  ],
+  "image_size": 224,
+  "best_epoch": 12,
+  "best_val_accuracy": 0.9028,
+  "best_val_loss": 0.3252,
+  "temperature": 1.0,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "label_smoothing": 0.06,
+  "training_seconds": 229.97,
+  "train_samples": 240,
+  "val_samples": 72,
+  "onnx_path": "C:\\Users\\saigo\\.gemini\\antigravity\\scratch\\agrigrade-ai\\ml_pipeline\\artifacts\\agrigrade_mobilenetv3.onnx",
+  "checkpoint_path": "C:\\Users\\saigo\\.gemini\\antigravity\\scratch\\agrigrade-ai\\ml_pipeline\\artifacts\\agrigrade_mobilenetv3.pt",
+  "trained_at": "2026-12-17T03:07:56.505602+00:00"
+}

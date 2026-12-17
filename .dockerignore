@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite*
+ml_pipeline/data/
+frontend/node_modules/
+frontend/dist/
+.git/
